@@ -55,7 +55,7 @@ forbidden_dir="$(find "$TSIC_PUBLIC_ROOT" -mindepth 2 -type d \( \
 \) -print -quit)"
 [[ -z "$forbidden_dir" ]] || fail "generated or private directory found: $forbidden_dir"
 
-large_file="$(find "$TSIC_PUBLIC_ROOT" -type f -size +50M -print -quit)"
+large_file="$(find "$TSIC_PUBLIC_ROOT" -path "$TSIC_PUBLIC_ROOT/.git" -prune -o -type f -size +50M -print -quit)"
 [[ -z "$large_file" ]] || fail "file exceeds 50 MiB: $large_file"
 
 if grep -IRnE --exclude-dir=.git \
