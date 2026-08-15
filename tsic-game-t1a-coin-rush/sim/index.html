@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#020b22">
+    <title>T1-A 星速金幣衝刺</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="model.js" defer></script>
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="simulator">
+      <header class="masthead">
+        <p class="kicker">T1-A · HIGH ALTITUDE ARCADE</p>
+        <h1>星速金幣衝刺</h1>
+        <p class="lede">90 秒追分。接住星星，穿過炸彈雨。</p>
+      </header>
+
+      <section class="game-stage" aria-label="星速金幣衝刺遊戲模擬器">
+        <div class="viewport-shell" id="viewport-shell">
+          <canvas
+            id="game-canvas"
+            width="640"
+            height="480"
+            tabindex="0"
+            aria-label="遊戲畫面。使用 A、D 或左右方向鍵移動角色。"
+          >你的瀏覽器不支援 Canvas。</canvas>
+
+          <div class="game-overlay" id="game-overlay">
+            <div class="overlay-content">
+              <p class="overlay-kicker" id="overlay-kicker">T1-A / FLIGHT 01</p>
+              <h2 id="overlay-title">90 秒衝刺</h2>
+              <p class="overlay-copy" id="overlay-copy">收集金幣，閃避炸彈與巡迴障礙。</p>
+              <div class="result-line" id="result-line" hidden>
+                <span>本局 <strong id="result-score">0</strong></span>
+                <span>最高 <strong id="result-high-score">0</strong></span>
+              </div>
+              <button class="start-button" id="start-button" type="button">開始遊戲</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-line" role="status" aria-live="polite">
+          <span><small>SCORE</small><strong id="score-value">000</strong></span>
+          <span><small>TIME</small><strong><b id="time-value">90</b>s</strong></span>
+          <span><small>HP</small><strong id="hp-value" aria-label="3 點生命">◆◆◆</strong></span>
+          <span class="boost-status" id="boost-status"><small>STATUS</small><strong>SPEED 8</strong></span>
+        </div>
+
+        <p class="rule-line">金幣 +1 / +3 / +5 · 炸彈 −1 / −2 HP · 星星 8 秒加速無敵</p>
+        <p class="keyboard-help"><kbd>A</kbd><kbd>D</kbd> 或 <kbd>←</kbd><kbd>→</kbd> 移動 · <kbd>Space</kbd> / <kbd>Enter</kbd> 開始</p>
+
+        <div class="touch-controls" aria-label="觸控操作">
+          <button class="touch-button direction-button" type="button" data-control="left" aria-label="向左移動">←</button>
+          <button class="touch-button compact-button" id="touch-start" type="button" aria-label="開始或重新開始">START</button>
+          <button class="touch-button direction-button" type="button" data-control="right" aria-label="向右移動">→</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

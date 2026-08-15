@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071b31">
+  <title>世界 IC 盃｜T1-B 足球 × IC 產業遊戲</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="broadcast-shell">
+    <header class="broadcast-bar">
+      <div class="brand" aria-label="世界 IC 盃">
+        <span class="brand-mark">T1-B</span>
+        <span class="brand-title">世界 <b>IC</b> 盃</span>
+      </div>
+      <div class="live-status" aria-live="polite">
+        <i aria-hidden="true"></i>
+        <span id="state-readout">選角轉播中</span>
+      </div>
+      <button id="sound-toggle" class="sound-toggle" type="button" aria-label="切換音效" title="切換音效">♪</button>
+    </header>
+
+    <section class="stadium-stage" aria-label="世界 IC 盃遊戲畫面">
+      <canvas id="game" width="960" height="540" tabindex="0"
+        aria-label="世界 IC 盃。左右移動，短按確認可開始、發動技能或射門；長按確認返回選單。"></canvas>
+      <div id="boot" class="boot-screen" role="status">
+        <span>載入球場</span>
+        <b>WORLD IC CUP</b>
+      </div>
+      <div class="scanlines" aria-hidden="true"></div>
+    </section>
+
+    <section class="match-strip" aria-label="操作說明">
+      <p id="mode-hint">← → 選擇球員・動作鍵開賽</p>
+      <p class="system-hint"><b>ENERGY ×5</b><span>自動輪盤・每 10 COMBO 抽加成</span></p>
+      <p class="keyboard-hint">A / D 或方向鍵移動　Space / Enter 確認／技能／射門　Esc 選單　R 重玩</p>
+    </section>
+
+    <nav class="touch-controls" aria-label="右側三鍵遊戲控制器">
+      <button type="button" data-control="left" aria-label="向左">
+        <span>←</span><small data-short="左">PIN 13・左</small>
+      </button>
+      <button type="button" data-control="right" aria-label="向右">
+        <span>→</span><small data-short="右">PIN 17・右</small>
+      </button>
+      <button type="button" data-control="confirm" aria-label="短按確認或發動技能，長按返回選單">
+        <span>●</span><small data-short="確認">PIN 18・短按確認／長按選單</small>
+      </button>
+    </nav>
+
+    <p class="sr-only" id="a11y-status" aria-live="assertive"></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

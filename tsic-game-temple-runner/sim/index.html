@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <title>Runeway: Echo Vault — TSIC Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <header class="masthead" aria-label="Game information">
+      <div class="brand">TSIC <span>ARCADE</span></div>
+      <div class="signal"><i></i> FPGA RULESET / BROWSER PREVIEW</div>
+    </header>
+
+    <section class="stage" aria-label="Runeway Echo Vault game simulator">
+      <div class="bezel">
+        <canvas id="game" width="320" height="240" tabindex="0" aria-label="Playable three lane arcade runner"></canvas>
+        <div id="boot" class="boot">SYNCING ECHO GATE…</div>
+        <div class="scanlines" aria-hidden="true"></div>
+      </div>
+      <p class="caption">A courier, a collapsing vault, three ways through.</p>
+    </section>
+
+    <section class="controls" aria-label="Controls">
+      <div class="control-copy">
+        <h1>RUNEWAY <span>// ECHO VAULT</span></h1>
+        <p>Follow the cyan coin line. Jump amber seals, slide beneath magenta gates, then spend charged echoes to phase through one mistake.</p>
+      </div>
+      <div class="keys" aria-label="Keyboard controls">
+        <button data-action="left"><kbd>A</kbd><span>LANE −</span></button>
+        <button data-action="right"><kbd>D</kbd><span>LANE +</span></button>
+        <button data-action="jump"><kbd>W</kbd><span>JUMP</span></button>
+        <button data-action="slide"><kbd>S</kbd><span>SLIDE</span></button>
+        <button data-action="phase"><kbd>E</kbd><span>PHASE</span></button>
+      </div>
+    </section>
+
+    <footer>
+      <span>← → / A D move · W / Space jump · S slide · E phase</span>
+      <span>P pause · M audio · hardware pause: LEFT + RIGHT</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

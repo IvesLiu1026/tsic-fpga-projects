@@ -1,0 +1,329 @@
+{
+  "atlases": {
+    "mux_player": {
+      "bits_per_word": 4,
+      "frame_order": [
+        {
+          "foreground_bbox_in_cell": [
+            109,
+            99,
+            349,
+            375
+          ],
+          "id": 0,
+          "name": "idle",
+          "nontransparent_words": 455,
+          "source_cell": [
+            0,
+            0,
+            443,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            80,
+            104,
+            329,
+            384
+          ],
+          "id": 1,
+          "name": "run_contact_a",
+          "nontransparent_words": 432,
+          "source_cell": [
+            443,
+            0,
+            887,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            68,
+            104,
+            331,
+            384
+          ],
+          "id": 2,
+          "name": "run_passing",
+          "nontransparent_words": 436,
+          "source_cell": [
+            887,
+            0,
+            1330,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            71,
+            106,
+            323,
+            384
+          ],
+          "id": 3,
+          "name": "run_contact_b",
+          "nontransparent_words": 437,
+          "source_cell": [
+            1330,
+            0,
+            1774,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            92,
+            44,
+            361,
+            359
+          ],
+          "id": 4,
+          "name": "jump_rise",
+          "nontransparent_words": 378,
+          "source_cell": [
+            0,
+            443,
+            443,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            68,
+            33,
+            343,
+            296
+          ],
+          "id": 5,
+          "name": "jump_apex",
+          "nontransparent_words": 444,
+          "source_cell": [
+            443,
+            443,
+            887,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            57,
+            43,
+            330,
+            353
+          ],
+          "id": 6,
+          "name": "switch_activate",
+          "nontransparent_words": 361,
+          "source_cell": [
+            887,
+            443,
+            1330,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            50,
+            99,
+            386,
+            353
+          ],
+          "id": 7,
+          "name": "damage_recoil",
+          "nontransparent_words": 326,
+          "source_cell": [
+            1330,
+            443,
+            1774,
+            887
+          ]
+        }
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "source": "art/source/mux-spritesheet-gpt-image-2-v1.png",
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "source_sha256": "49f157de4c4065afa7deb79200e71440081add83df7dc00ecec71e2512afca0a",
+      "transparent_index": 0,
+      "word_count": 8192
+    },
+    "track_objects": {
+      "bits_per_word": 4,
+      "frame_order": [
+        {
+          "foreground_bbox_in_cell": [
+            107,
+            137,
+            360,
+            399
+          ],
+          "id": 0,
+          "name": "cart_normal",
+          "nontransparent_words": 144,
+          "source_cell": [
+            0,
+            0,
+            429,
+            458
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            91,
+            104,
+            344,
+            399
+          ],
+          "id": 1,
+          "name": "cart_warning",
+          "nontransparent_words": 123,
+          "source_cell": [
+            429,
+            0,
+            858,
+            458
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            50,
+            215,
+            359,
+            400
+          ],
+          "id": 2,
+          "name": "barrier_normal",
+          "nontransparent_words": 79,
+          "source_cell": [
+            858,
+            0,
+            1287,
+            458
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            22,
+            138,
+            330,
+            400
+          ],
+          "id": 3,
+          "name": "barrier_warning",
+          "nontransparent_words": 88,
+          "source_cell": [
+            1287,
+            0,
+            1717,
+            458
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            116,
+            64,
+            352,
+            322
+          ],
+          "id": 4,
+          "name": "signal_cell",
+          "nontransparent_words": 121,
+          "source_cell": [
+            0,
+            458,
+            429,
+            916
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            93,
+            64,
+            327,
+            322
+          ],
+          "id": 5,
+          "name": "signal_cell_pulse",
+          "nontransparent_words": 123,
+          "source_cell": [
+            429,
+            458,
+            858,
+            916
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            124,
+            49,
+            281,
+            322
+          ],
+          "id": 6,
+          "name": "switch_left",
+          "nontransparent_words": 87,
+          "source_cell": [
+            858,
+            458,
+            1287,
+            916
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            96,
+            49,
+            252,
+            322
+          ],
+          "id": 7,
+          "name": "switch_right",
+          "nontransparent_words": 87,
+          "source_cell": [
+            1287,
+            458,
+            1717,
+            916
+          ]
+        }
+      ],
+      "frame_size": [
+        16,
+        16
+      ],
+      "source": "art/source/track-objects-gpt-image-2-v1.png",
+      "source_dimensions": [
+        1717,
+        916
+      ],
+      "source_sha256": "0051be722c1d7db9d7df29bdb69a3a6c44c22bebd24dc6d809b8fb0cbec5a3d8",
+      "transparent_index": 0,
+      "word_count": 2048
+    }
+  },
+  "format": "LAST SIGNAL shared-palette 4bpp atlas v1",
+  "palette_rgb888": [
+    "#FF00FF",
+    "#02050B",
+    "#050B16",
+    "#0A1424",
+    "#13233A",
+    "#17202D",
+    "#222D3C",
+    "#40536A",
+    "#73879D",
+    "#075E72",
+    "#12D9D0",
+    "#E9FFFF",
+    "#FFC247",
+    "#FF7A3D",
+    "#FF3F5F",
+    "#64FFF1"
+  ]
+}

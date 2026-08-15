@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111319">
+  <title>TSIC Project - Coinfall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="arcade">
+    <header class="topbar">
+      <div class="identity">
+        <span>TSIC PROJECT</span>
+        <strong>COINFALL</strong>
+      </div>
+      <div class="telemetry" aria-live="polite">
+        <span id="state-readout">TITLE</span>
+        <span id="slot-readout">SLOTS 0/8</span>
+        <button id="sound" type="button" title="Toggle sound" aria-label="Toggle sound">&#9835;</button>
+      </div>
+    </header>
+
+    <section class="playfield">
+      <div class="screen">
+        <canvas id="game" width="640" height="480" tabindex="0"
+          aria-label="Coinfall FPGA game simulator"></canvas>
+        <div id="boot" class="boot">LOADING ROM</div>
+      </div>
+
+      <aside class="scoreboard" aria-label="Local leaderboard">
+        <p>LOCAL TABLE</p>
+        <ol>
+          <li><b>01</b><span id="rank-1">000000</span></li>
+          <li><b>02</b><span id="rank-2">000000</span></li>
+          <li><b>03</b><span id="rank-3">000000</span></li>
+        </ol>
+        <dl>
+          <div><dt>FRAME</dt><dd id="frame-readout">00000</dd></div>
+          <div><dt>ENERGY</dt><dd id="energy-readout">63</dd></div>
+          <div><dt>MAGNET</dt><dd id="magnet-readout">38</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <nav class="controls" aria-label="Five button controls">
+      <button type="button" data-control="left" title="Left: A or Left Arrow">
+        <span aria-hidden="true">&larr;</span><small>BTN 1</small>
+      </button>
+      <button type="button" data-control="right" title="Right: D or Right Arrow">
+        <span aria-hidden="true">&rarr;</span><small>BTN 2</small>
+      </button>
+      <button type="button" data-control="jump" title="Jump: W, Up Arrow, or Space">
+        <span aria-hidden="true">&uarr;</span><small>BTN 3</small>
+      </button>
+      <button type="button" data-control="slide" title="Slide: S or Down Arrow">
+        <span aria-hidden="true">&darr;</span><small>BTN 4</small>
+      </button>
+      <button type="button" data-control="magnet" title="Magnet: M or Shift">
+        <span aria-hidden="true">&#9678;</span><small>BTN 5</small>
+      </button>
+    </nav>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

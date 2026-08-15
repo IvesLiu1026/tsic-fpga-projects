@@ -1,0 +1,9 @@
+impl/
+build/
+skills/fs/*.fs
+*.user
+.agents
+.DS_Store
+__pycache__/
+*.pyc
+art/rtl-preview/*.ppm

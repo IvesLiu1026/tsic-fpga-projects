@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17152c">
+  <title>Pet Run — Moonlit Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <a class="brand" href="#" aria-label="Pet Run home"><i></i>PET RUN</a>
+      <div class="chapter">CH. 01 <span>月夜市集</span></div>
+      <button id="sound" class="sound" aria-label="切換音效">♪</button>
+    </header>
+
+    <section class="game-wrap" aria-label="Pet Run playable game">
+      <div class="screen">
+        <canvas id="game" width="384" height="216" tabindex="0" aria-label="橫向跑酷遊戲，跳躍收集 Jelly 與能量食物"></canvas>
+        <div class="glass" aria-hidden="true"></div>
+        <div id="boot" class="boot"><span></span>點亮街燈中</div>
+      </div>
+      <aside class="side-note" aria-hidden="true"><b>RUN 01</b><span>FOLLOW<br>THE LIGHTS</span></aside>
+    </section>
+
+    <section class="dock" aria-label="遊戲操作">
+      <div class="intro">
+        <p class="eyebrow">SWEET ROUTE / HARD MODE</p>
+        <h1>沿著 Jelly，<br><em>讀懂下一個動作。</em></h1>
+      </div>
+      <div class="actions">
+        <button data-action="jump"><kbd>SPACE ×2</kbd><span>二段跳</span></button>
+        <button data-action="slide"><kbd>↓</kbd><span>滑行</span></button>
+      </div>
+      <p class="hint">軟糖成串＝路線 · 光泡＝POWER<br>暖色點心補 ENERGY · 紅紋一定要躲</p>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

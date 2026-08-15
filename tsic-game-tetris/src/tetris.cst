@@ -1,0 +1,25 @@
+IO_LOC "tmds_d_p[0]" 30,29;
+IO_PORT "tmds_d_p[0]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[1]" 32,31;
+IO_PORT "tmds_d_p[1]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_d_p[2]" 35,34;
+IO_PORT "tmds_d_p[2]" PULL_MODE=NONE DRIVE=8;
+IO_LOC "tmds_clk_p" 28,27;
+IO_PORT "tmds_clk_p" PULL_MODE=NONE DRIVE=8;
+
+IO_LOC "resetn" 14;
+IO_PORT "resetn" PULL_MODE=UP;
+IO_LOC "clk" 45;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// TSIC-HW-TN4K-5BTN revision 1.0: physical order left to right.
+IO_LOC "btn_1" 19;
+IO_PORT "btn_1" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_2" 16;
+IO_PORT "btn_2" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_3" 13;
+IO_PORT "btn_3" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_4" 17;
+IO_PORT "btn_4" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_5" 18;
+IO_PORT "btn_5" PULL_MODE=UP BANK_VCCIO=1.8;

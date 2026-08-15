@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="T4-B Dino Game deterministic browser mirror — menu, four skins, 60-second catch run, pause, and game over."
+    />
+    <meta name="theme-color" content="#100d12" />
+    <title>Dino Game — T4-B Browser Mirror</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="game-workspace" aria-label="Dino Game 瀏覽器模擬器">
+      <section class="stage" id="stage" aria-label="640 × 480 HDMI 語意鏡像">
+        <canvas
+          id="game"
+          width="640"
+          height="480"
+          tabindex="0"
+          aria-label="Dino Game。方向鍵或 WASD 選單與移動，Enter 或空白鍵確認，Q 或 P 暫停，Escape 回主選單。"
+        ></canvas>
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="glass" aria-hidden="true"></div>
+        <div class="boot-wipe" aria-hidden="true"></div>
+
+        <div class="stage-label" aria-hidden="true">
+          <span>T4-B · 60 HZ SEMANTIC MIRROR</span>
+          <span id="asset-status">LOADING ART</span>
+        </div>
+
+        <div class="touch-utility" aria-label="行動版功能鍵">
+          <button type="button" data-input="pause" aria-label="暫停或繼續">II</button>
+          <button type="button" data-input="escape" aria-label="回主選單">ESC</button>
+        </div>
+      </section>
+
+      <p class="control-hint" id="control-hint">
+        <span><kbd>←</kbd><kbd>→</kbd> MOVE</span>
+        <span><kbd>↑</kbd><kbd>↓</kbd> MENU</span>
+        <span><kbd>ENTER</kbd> SELECT</span>
+        <span><kbd>Q</kbd>/<kbd>P</kbd> PAUSE</span>
+        <span><kbd>ESC</kbd> TITLE</span>
+      </p>
+
+      <nav class="touch-controls" aria-label="Dino Game 螢幕控制器">
+        <button type="button" data-input="left" aria-label="左">←</button>
+        <button type="button" data-input="down" aria-label="下一項">↓</button>
+        <button class="select-button" type="button" data-input="select" aria-label="確認">
+          OK
+        </button>
+        <button type="button" data-input="up" aria-label="上一項">↑</button>
+        <button type="button" data-input="right" aria-label="右">→</button>
+      </nav>
+
+      <p class="sr-status" id="sr-status" role="status" aria-live="polite">
+        Dino Game title menu. Play selected.
+      </p>
+    </main>
+
+    <script src="./engine.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

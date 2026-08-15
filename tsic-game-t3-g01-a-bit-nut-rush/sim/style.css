@@ -1,0 +1,218 @@
+:root {
+  color-scheme: dark;
+  --ink: #0b1026;
+  --panel: #151b35;
+  --line: #364467;
+  --cream: #fff1c1;
+  --gold: #f9c74f;
+  --cyan: #2dd4bf;
+  --orange: #f9844a;
+  --steel: #8a9ab8;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; margin: 0; }
+button { font: inherit; }
+
+body {
+  background:
+    radial-gradient(circle at 50% -20%, #314b77 0, #111b33 43%, #060a13 78%),
+    var(--ink);
+  color: var(--cream);
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+.arcade {
+  width: min(1120px, 100%);
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: 18px clamp(14px, 3vw, 36px) 20px;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 16px;
+}
+
+.topbar {
+  min-height: 48px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.identity {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.identity span, .scoreboard p {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.identity strong { font-size: 20px; }
+
+.telemetry {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--steel);
+  font-size: 10px;
+}
+
+.telemetry b { color: var(--cream); }
+
+#sound {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+}
+
+#sound.muted { color: var(--steel); }
+
+.playfield {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(170px, 1fr);
+  align-items: center;
+  gap: clamp(16px, 3vw, 34px);
+}
+
+.screen {
+  position: relative;
+  width: min(100%, 800px);
+  aspect-ratio: 4 / 3;
+  justify-self: end;
+  overflow: hidden;
+  border: 1px solid #7586a6;
+  border-radius: 9px;
+  background: var(--ink);
+  box-shadow:
+    0 30px 70px #000c,
+    0 0 0 7px #050811,
+    0 0 46px #2dd4bf18;
+}
+
+.screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffffff1f;
+  border-radius: 8px;
+  box-shadow: inset 0 0 42px #0005;
+  pointer-events: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  outline: 0;
+  touch-action: none;
+}
+
+.boot {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--gold);
+  font-size: 12px;
+  transition: opacity 160ms linear;
+}
+
+.boot.done { opacity: 0; pointer-events: none; }
+
+.scoreboard {
+  align-self: stretch;
+  border-left: 1px solid var(--line);
+  padding: 24px 0 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.scoreboard dl { margin: 8px 0 24px; }
+.scoreboard dl div {
+  min-height: 32px;
+  border-bottom: 1px solid #2a3552;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.scoreboard dt { color: var(--steel); font-size: 10px; }
+.scoreboard dd { margin: 0; color: var(--cream); }
+
+.rules {
+  color: var(--steel) !important;
+  font-weight: 400 !important;
+  line-height: 1.8;
+}
+
+.controls {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 104px);
+  justify-content: center;
+  gap: 8px;
+}
+
+.controls button {
+  width: 104px;
+  height: 58px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: linear-gradient(#1c2542, #11172b);
+  color: var(--cream);
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  box-shadow: 0 5px 0 #070b16, 0 9px 18px #0005;
+  transition: transform 80ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.controls button span {
+  display: block;
+  min-height: 27px;
+  font: 700 22px/27px system-ui, sans-serif;
+}
+
+.controls button small {
+  display: block;
+  color: var(--steel);
+  font-size: 8px;
+}
+
+.controls button.active {
+  transform: translateY(4px);
+  border-color: var(--orange);
+  background: var(--orange);
+  color: var(--ink);
+  box-shadow: 0 1px 0 #5e2818, 0 4px 10px #0005;
+}
+.controls button.active small { color: var(--ink); }
+
+@media (max-width: 760px) {
+  .arcade { min-height: auto; padding: 10px; gap: 11px; }
+  .identity span, .telemetry span:not(:first-child) { display: none; }
+  .identity strong { font-size: 16px; }
+  .playfield { display: block; }
+  .screen { width: 100%; }
+  .scoreboard { display: none; }
+  .controls {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .controls button { width: 100%; height: 54px; }
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="SKY UNLOCK realistic three-button aerial combat simulator"
+    />
+    <meta name="theme-color" content="#050a0e" />
+    <title>SKY UNLOCK — Flight Simulator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="sim-shell">
+      <header class="masthead">
+        <div class="brand-lockup">
+          <p class="eyebrow">T3-G08-B · THREE-BUTTON FLIGHT SYSTEM</p>
+          <h1>SKY UNLOCK</h1>
+          <p class="deck">Survive the intercept. Recover fire control. Own the sky.</p>
+        </div>
+        <div class="run-state" aria-live="polite">
+          <span class="run-dot"></span>
+          <span id="run-state">60 HZ · WEAPON LOCKED</span>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="遊戲模擬器">
+        <div class="stage-column">
+          <div class="screen-frame" id="screen-frame">
+            <canvas
+              id="game"
+              width="640"
+              height="480"
+              aria-label="SKY UNLOCK 640 乘 480 模擬 HDMI 畫面"
+            ></canvas>
+            <div class="screen-scanlines" aria-hidden="true"></div>
+            <div class="screen-glass" aria-hidden="true"></div>
+            <div class="screen-id" aria-hidden="true">
+              <span>SU-08B</span>
+              <span>VISUAL SIMULATION</span>
+            </div>
+            <div class="event-banner" id="event-banner">FIRE CONTROL LOCKED</div>
+            <div class="asset-status" id="asset-status" aria-live="polite">
+              LOADING IMAGE ASSETS
+            </div>
+          </div>
+
+          <div class="touch-controls" aria-label="原板右側三鍵控制器">
+            <button data-button="left" aria-label="左鍵">LEFT</button>
+            <button data-button="right" aria-label="右鍵">RIGHT</button>
+            <button class="action-button" data-button="action">ACTION</button>
+          </div>
+        </div>
+
+        <aside class="telemetry" aria-label="模擬板狀態">
+          <div class="telemetry-heading">
+            <span>FLIGHT TELEMETRY</span>
+            <button id="restart" type="button">REDEPLOY ↵</button>
+          </div>
+
+          <dl class="readout">
+            <div><dt>WEAPON</dt><dd id="weapon">LOCKED</dd></div>
+            <div><dt>HP</dt><dd id="hp">3 / 3</dd></div>
+            <div><dt>SCORE</dt><dd id="score">000</dd></div>
+            <div><dt>TIME</dt><dd id="time">000</dd></div>
+            <div><dt>ENEMIES</dt><dd id="enemies">0 / 6</dd></div>
+            <div><dt>SHOTS</dt><dd id="shots">0 / 4</dd></div>
+          </dl>
+
+          <div class="control-copy">
+            <p class="section-label">PHYSICAL THREE-BUTTON MAP</p>
+            <p><kbd>A</kbd> 左 · <kbd>D</kbd> 右 · <kbd>SPACE</kbd> ACTION</p>
+            <p><kbd>A</kbd>+<kbd>SPACE</kbd> 上 · <kbd>D</kbd>+<kbd>SPACE</kbd> 下</p>
+            <p>ACTION 單按約 3 frames：射擊／OVER 後重新部署</p>
+          </div>
+
+          <div class="board-note">
+            <p class="section-label">VISUAL BUILD SCOPE</p>
+            <p>
+              Browser 使用生成圖像與 Canvas 光影；三鍵規則、6/4/4 slots、HP、解鎖與
+              cooldown 維持不變。RTL renderer 與 bitstream 本次未修改。
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./engine.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

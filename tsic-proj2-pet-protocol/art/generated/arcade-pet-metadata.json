@@ -1,0 +1,34 @@
+{
+  "source": "art/generated/arcade-pet-source.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "frame_order": [
+    "idle",
+    "run",
+    "jump",
+    "purge"
+  ],
+  "source_subject_sizes": [
+    [
+      223,
+      410
+    ],
+    [
+      280,
+      391
+    ],
+    [
+      239,
+      354
+    ],
+    [
+      311,
+      366
+    ]
+  ],
+  "opaque_color_count": 15,
+  "atlas_mem_words": 4096,
+  "idle_mem_words": 1024
+}

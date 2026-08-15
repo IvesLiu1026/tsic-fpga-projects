@@ -1,0 +1,6 @@
+impl/
+skills/fs/*.fs
+*.user
+.agents
+build/
+.DS_Store

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1026">
+  <title>BIT NUT RUSH — T3-G01-A</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230b1026'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f9c74f'/%3E%3Cpath d='M12 9h5.5a4 4 0 0 1 1 7.87A4 4 0 0 1 17.5 25H12V9Zm3 3v3h2.5a1.5 1.5 0 0 0 0-3H15Zm0 6v4h2.5a2 2 0 0 0 0-4H15Z' fill='%230b1026'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="arcade">
+    <header class="topbar">
+      <div class="identity">
+        <span>T3-G01-A</span>
+        <strong>BIT NUT RUSH</strong>
+      </div>
+      <div class="telemetry" aria-live="polite">
+        <span id="state-readout">TITLE</span>
+        <span>SCORE <b id="score-readout">000000</b></span>
+        <button id="sound" type="button" title="Toggle sound" aria-label="Toggle sound">♫</button>
+      </div>
+    </header>
+
+    <section class="playfield">
+      <div class="screen">
+        <canvas id="game" width="640" height="480" tabindex="0"
+          aria-label="BIT NUT RUSH FPGA game simulator"></canvas>
+        <div id="boot" class="boot">LOADING BIT NUT RUSH</div>
+      </div>
+
+      <aside class="scoreboard">
+        <p>RUN STATUS</p>
+        <dl>
+          <div><dt>SAFE</dt><dd id="safe-readout">000000</dd></div>
+          <div><dt>RISK</dt><dd id="risk-readout">000</dd></div>
+        </dl>
+        <p class="rules">
+          收集彼特幣會提高未保存分數與風險。BTN1+BTN2 短按可以存幣；
+          同時按住 0.75 秒暫停。受傷時未保存分數會掉落，可用磁鐵追回。
+        </p>
+      </aside>
+    </section>
+
+    <nav class="controls" aria-label="Three button controls">
+      <button type="button" data-control="btn1" title="Left: A or Left Arrow">
+        <span>←</span><small>BTN1 LEFT</small>
+      </button>
+      <button type="button" data-control="btn2" title="Right: D or Right Arrow">
+        <span>→</span><small>BTN2 RIGHT</small>
+      </button>
+      <button type="button" data-control="btn3" title="Action: W, Up, Space">
+        <span>↑</span><small>BTN3 JUMP</small>
+      </button>
+    </nav>
+  </main>
+  <script src="model.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

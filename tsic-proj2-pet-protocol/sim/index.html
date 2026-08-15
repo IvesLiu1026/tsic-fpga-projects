@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#b8b1a3">
+    <link rel="icon" href="data:,">
+    <title>TSIC Project / FPGA Web Bench</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="sim-shell">
+      <section class="game-bench" aria-label="TSIC Project FPGA browser simulator">
+        <header class="bench-header">
+          <div class="bench-brand">
+            <strong>TSIC PROJECT</strong>
+            <span>FPGA WEB BENCH / A4</span>
+          </div>
+          <div class="bench-signal" aria-live="polite">
+            <span class="signal-lamp" aria-hidden="true"></span>
+            <span id="sim-status">READY / 60 HZ</span>
+          </div>
+        </header>
+
+        <div class="screen-frame" id="screen-frame">
+          <canvas
+            id="game"
+            width="640"
+            height="480"
+            tabindex="0"
+            aria-label="TSIC Project arcade game output"
+          ></canvas>
+          <div class="home-hold" id="home-hold" aria-hidden="true">
+            <span id="home-hold-fill"></span>
+          </div>
+        </div>
+
+        <div class="control-deck" aria-label="FPGA button test controls">
+          <button class="control-button control-left" data-control="left" type="button" aria-label="Left">
+            <span class="control-symbol" aria-hidden="true">&#8592;</span>
+            <span class="control-name">LEFT</span>
+            <kbd>A</kbd>
+          </button>
+          <button class="control-button control-right" data-control="right" type="button" aria-label="Right">
+            <span class="control-symbol" aria-hidden="true">&#8594;</span>
+            <span class="control-name">RIGHT</span>
+            <kbd>D</kbd>
+          </button>
+          <button class="control-button control-jump" data-control="jump" type="button" aria-label="Jump">
+            <span class="control-symbol" aria-hidden="true">&#8593;</span>
+            <span class="control-name">JUMP</span>
+            <kbd>W</kbd>
+          </button>
+          <button class="control-button control-fire" data-control="fire" type="button" aria-label="Fire">
+            <span class="control-symbol control-dot" aria-hidden="true"></span>
+            <span class="control-name">FIRE</span>
+            <kbd>J</kbd>
+          </button>
+          <button class="control-button control-skill" data-control="skill" type="button" aria-label="Skill">
+            <span class="control-symbol" aria-hidden="true">S</span>
+            <span class="control-name">SKILL</span>
+            <kbd>K</kbd>
+          </button>
+          <button class="control-button control-start" data-control="start" type="button" aria-label="Start or Home">
+            <span class="control-symbol" aria-hidden="true">I/O</span>
+            <span class="control-name">START</span>
+            <kbd>ENTER</kbd>
+          </button>
+        </div>
+
+        <footer class="bench-footer">
+          <div class="mode-readout">
+            <span>MODE</span>
+            <strong id="mode-readout">TITLE</strong>
+          </div>
+          <div class="run-readout" id="run-readout">S1 / 018 / 000</div>
+          <button class="reset-button" id="reset-button" type="button" aria-label="Reset simulator" title="Reset simulator">&#8635;</button>
+        </footer>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>

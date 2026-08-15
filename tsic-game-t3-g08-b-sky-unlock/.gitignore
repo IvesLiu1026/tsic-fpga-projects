@@ -1,0 +1,6 @@
+impl/
+build/
+art/rtl-preview/*.ppm
+skills/fs/*.fs
+*.user
+.agents

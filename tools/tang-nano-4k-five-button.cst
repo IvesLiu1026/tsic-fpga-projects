@@ -1,0 +1,14 @@
+// TSIC-HW-TN4K-5BTN revision 1.0
+// Raw buttons are active-low and ordered by physical position, left to right.
+// Breadboard columns 22, 18, 19, 20, 21 map to FPGA pins 19, 16, 13, 17, 18.
+
+IO_LOC "btn_1" 19;
+IO_PORT "btn_1" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_2" 16;
+IO_PORT "btn_2" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_3" 13;
+IO_PORT "btn_3" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_4" 17;
+IO_PORT "btn_4" PULL_MODE=UP BANK_VCCIO=1.8;
+IO_LOC "btn_5" 18;
+IO_PORT "btn_5" PULL_MODE=UP BANK_VCCIO=1.8;

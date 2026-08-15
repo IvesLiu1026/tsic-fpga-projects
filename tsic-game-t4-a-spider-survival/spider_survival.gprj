@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+  <Template>FPGA</Template>
+  <Version>5</Version>
+  <Device name="GW1NSR-4C" pn="GW1NSR-LV4CQN48PC6/I5">gw1nsr4c-000</Device>
+  <FileList>
+    <File path="src/common/debounce3.v" type="file.verilog" enable="1"/>
+    <File path="src/common/ff_sync.v" type="file.verilog" enable="1"/>
+    <File path="src/common/reset_sync.v" type="file.verilog" enable="1"/>
+    <File path="src/game/spider_survival_defs.vh" type="file.verilog" enable="1"/>
+    <File path="src/game/spider_survival_spawn_pattern.v" type="file.verilog" enable="1"/>
+    <File path="src/game/spider_survival_state.v" type="file.verilog" enable="1"/>
+    <File path="src/video/video_timing_640x480.v" type="file.verilog" enable="1"/>
+    <File path="src/video/spider_sprite_rom.v" type="file.verilog" enable="1"/>
+    <File path="src/video/spider_renderer.v" type="file.verilog" enable="1"/>
+    <File path="src/video/spider_survival_video_core.v" type="file.verilog" enable="1"/>
+    <File path="src/hdmi/tmds_encoder.v" type="file.verilog" enable="1"/>
+    <File path="src/hdmi/tmds_tx.v" type="file.verilog" enable="1"/>
+    <File path="src/ip/gowin_pllvr.v" type="file.verilog" enable="1"/>
+    <File path="src/ip/gowin_clkdiv.v" type="file.verilog" enable="1"/>
+    <File path="src/top.v" type="file.verilog" enable="1"/>
+    <File path="src/spider_survival.cst" type="file.cst" enable="1"/>
+    <File path="src/spider_survival.sdc" type="file.sdc" enable="1"/>
+  </FileList>
+</Project>

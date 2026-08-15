@@ -1,0 +1,6 @@
+# Keep svls parsing, navigation, and completion without enforcing a style guide.
+# Add individual rules here later if this project adopts a shared convention.
+
+[textrules]
+
+[syntaxrules]

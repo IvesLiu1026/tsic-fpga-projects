@@ -1,0 +1,1351 @@
+{
+  "algorithm_version": "dino-fixed-rom-v2",
+  "determinism": {
+    "alpha_threshold_inclusive": 128,
+    "crop": "per-cell bounding box of alpha >= threshold",
+    "dithering": false,
+    "fit": "aspect-preserving within one-pixel frame padding",
+    "message_rasterization": "literal 5x7 rows at x=character_index*6; row 7 blank",
+    "object_alignment": "horizontal and vertical center",
+    "quantization": "nearest literal RGB888 palette entry by squared RGB distance; lowest-index tie",
+    "sampling": "integer pixel-center nearest-neighbour",
+    "skin_alignment": "horizontal center, one-pixel bottom padding"
+  },
+  "inputs": [
+    {
+      "path": "art/source/dino-skins-gpt-image-2-v1.png",
+      "png_color_type": 2,
+      "role": "immutable_gpt_image_source",
+      "sha256": "ba7917c2169e20181a10f7fef221f8b84731cf8afc2df2688e1b96106d6029e9",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "art/source/dino-objects-gpt-image-2-v1.png",
+      "png_color_type": 2,
+      "role": "immutable_gpt_image_source",
+      "sha256": "117f87f17699cd31299bf16ca72792eacabdcddfbee7596136b78195a0e50419",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "path": "art/generated/dino-skins-alpha-v1.png",
+      "png_color_type": 6,
+      "role": "reviewed_alpha_intermediate",
+      "sha256": "2eb9be0e49dedcc21b1b990247efd892e5037ff3fc2907c45ad24f1323dcdc45",
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "art/generated/dino-objects-alpha-v1.png",
+      "png_color_type": 6,
+      "role": "reviewed_alpha_intermediate",
+      "sha256": "c7316e32fb46460b64bdf584692a580b610d0dcb5c3bb888664cad698db70747",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "message": {
+    "algorithm_version": "dino-fixed-rom-v2",
+    "atlas": {
+      "path": "art/generated/dino_message_1bpp_atlas.png",
+      "raw_rgba_sha256": "38d32db6c417577888e6fe7236104d16b5c3eaf8bdb8bdc831fd21ff935ea8a6",
+      "size": [
+        128,
+        256
+      ]
+    },
+    "glyph_lineage": "src/overlay/dino_ui_layer.v font_row 5x7 patterns",
+    "glyph_table_sha256": "b093f59169993387dc3723a7ab12083c4e097e34a31c74bced9b243c8627bb70",
+    "layout": {
+      "address_concatenation": "{message_id[4:0], row[2:0], x[6:0]}",
+      "address_formula": "message_id * 1024 + row * 128 + x",
+      "bit_meaning": {
+        "0": "blank",
+        "1": "ink"
+      },
+      "character_size": [
+        5,
+        7
+      ],
+      "character_stride_x": 6,
+      "payload_bits": 32768,
+      "reserved_blank_row": 7,
+      "rom_words": 32768,
+      "slot_count": 32,
+      "slot_size": [
+        128,
+        8
+      ],
+      "text_origin": [
+        0,
+        0
+      ],
+      "word_width_bits": 1
+    },
+    "messages": [
+      {
+        "base_address": 0,
+        "id": 0,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          53,
+          7
+        ],
+        "set_bits": 138,
+        "text": "DINO GAME",
+        "word_count": 1024
+      },
+      {
+        "base_address": 1024,
+        "id": 1,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          23,
+          7
+        ],
+        "set_bits": 53,
+        "text": "PLAY",
+        "word_count": 1024
+      },
+      {
+        "base_address": 2048,
+        "id": 2,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          65,
+          7
+        ],
+        "set_bits": 162,
+        "text": "CHANGE SKIN",
+        "word_count": 1024
+      },
+      {
+        "base_address": 3072,
+        "id": 3,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          71,
+          7
+        ],
+        "set_bits": 159,
+        "text": "START SELECT",
+        "word_count": 1024
+      },
+      {
+        "base_address": 4096,
+        "id": 4,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          65,
+          7
+        ],
+        "set_bits": 147,
+        "text": "SELECT SKIN",
+        "word_count": 1024
+      },
+      {
+        "base_address": 5120,
+        "id": 5,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          29,
+          7
+        ],
+        "set_bits": 89,
+        "text": "GREEN",
+        "word_count": 1024
+      },
+      {
+        "base_address": 6144,
+        "id": 6,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          35,
+          7
+        ],
+        "set_bits": 105,
+        "text": "ORANGE",
+        "word_count": 1024
+      },
+      {
+        "base_address": 7168,
+        "id": 7,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          23,
+          7
+        ],
+        "set_bits": 64,
+        "text": "BLUE",
+        "word_count": 1024
+      },
+      {
+        "base_address": 8192,
+        "id": 8,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          29,
+          7
+        ],
+        "set_bits": 79,
+        "text": "WHITE",
+        "word_count": 1024
+      },
+      {
+        "base_address": 9216,
+        "id": 9,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          77,
+          7
+        ],
+        "set_bits": 193,
+        "text": "ENTER CONFIRM",
+        "word_count": 1024
+      },
+      {
+        "base_address": 10240,
+        "id": 10,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          23,
+          7
+        ],
+        "set_bits": 62,
+        "text": "TIME",
+        "word_count": 1024
+      },
+      {
+        "base_address": 11264,
+        "id": 11,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          29,
+          7
+        ],
+        "set_bits": 80,
+        "text": "SCORE",
+        "word_count": 1024
+      },
+      {
+        "base_address": 12288,
+        "id": 12,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          23,
+          7
+        ],
+        "set_bits": 64,
+        "text": "BEST",
+        "word_count": 1024
+      },
+      {
+        "base_address": 13312,
+        "id": 13,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          35,
+          7
+        ],
+        "set_bits": 94,
+        "text": "SHIELD",
+        "word_count": 1024
+      },
+      {
+        "base_address": 14336,
+        "id": 14,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          35,
+          7
+        ],
+        "set_bits": 99,
+        "text": "PAUSED",
+        "word_count": 1024
+      },
+      {
+        "base_address": 15360,
+        "id": 15,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          53,
+          7
+        ],
+        "set_bits": 137,
+        "text": "GAME OVER",
+        "word_count": 1024
+      },
+      {
+        "base_address": 16384,
+        "id": 16,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          65,
+          7
+        ],
+        "set_bits": 156,
+        "text": "ENTER RETRY",
+        "word_count": 1024
+      },
+      {
+        "base_address": 17408,
+        "id": 17,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          59,
+          7
+        ],
+        "set_bits": 134,
+        "text": "SKILL MENU",
+        "word_count": 1024
+      },
+      {
+        "base_address": 18432,
+        "id": 18,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          41,
+          7
+        ],
+        "set_bits": 88,
+        "text": "TIME +5",
+        "word_count": 1024
+      },
+      {
+        "base_address": 19456,
+        "id": 19,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 19,
+        "text": "0",
+        "word_count": 1024
+      },
+      {
+        "base_address": 20480,
+        "id": 20,
+        "ink_bbox_xyxy_exclusive": [
+          1,
+          0,
+          4,
+          7
+        ],
+        "set_bits": 10,
+        "text": "1",
+        "word_count": 1024
+      },
+      {
+        "base_address": 21504,
+        "id": 21,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 14,
+        "text": "2",
+        "word_count": 1024
+      },
+      {
+        "base_address": 22528,
+        "id": 22,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 15,
+        "text": "3",
+        "word_count": 1024
+      },
+      {
+        "base_address": 23552,
+        "id": 23,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 14,
+        "text": "4",
+        "word_count": 1024
+      },
+      {
+        "base_address": 24576,
+        "id": 24,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 17,
+        "text": "5",
+        "word_count": 1024
+      },
+      {
+        "base_address": 25600,
+        "id": 25,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 16,
+        "text": "6",
+        "word_count": 1024
+      },
+      {
+        "base_address": 26624,
+        "id": 26,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 11,
+        "text": "7",
+        "word_count": 1024
+      },
+      {
+        "base_address": 27648,
+        "id": 27,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 17,
+        "text": "8",
+        "word_count": 1024
+      },
+      {
+        "base_address": 28672,
+        "id": 28,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          0,
+          5,
+          7
+        ],
+        "set_bits": 16,
+        "text": "9",
+        "word_count": 1024
+      },
+      {
+        "base_address": 29696,
+        "id": 29,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "set_bits": 9,
+        "text": "+",
+        "word_count": 1024
+      },
+      {
+        "base_address": 30720,
+        "id": 30,
+        "ink_bbox_xyxy_exclusive": [
+          0,
+          3,
+          5,
+          4
+        ],
+        "set_bits": 5,
+        "text": "-",
+        "word_count": 1024
+      },
+      {
+        "base_address": 31744,
+        "id": 31,
+        "ink_bbox_xyxy_exclusive": null,
+        "set_bits": 0,
+        "text": "",
+        "word_count": 1024
+      }
+    ],
+    "preview": {
+      "path": "art/generated/dino_message_1bpp_preview.png",
+      "raw_rgba_sha256": "9ecdabe19aedf4806eb42eac3f8f12a37aa51554c0e5fb4d4894c89602713b65",
+      "size": [
+        777,
+        435
+      ]
+    },
+    "rom": {
+      "bytes_as_text": 65536,
+      "path": "src/assets/dino_message_1bpp.mem",
+      "sha256": "35773d01757e63224249dc3061885b2b00a08c70fd9ad1093e925d31c457c760"
+    },
+    "schema_version": 1
+  },
+  "object": {
+    "address_formula": "object_type * 256 + y * 16 + x",
+    "frame_count": 8,
+    "frame_size": [
+      16,
+      16
+    ],
+    "frames": [
+      {
+        "base_address": 0,
+        "fitted_size": [
+          11,
+          14
+        ],
+        "frame_offset": [
+          2,
+          1
+        ],
+        "id": 0,
+        "name": "red_prehistoric_berry",
+        "nontransparent_pixels": 113,
+        "source_bbox_xyxy_exclusive": [
+          103,
+          144,
+          328,
+          429
+        ],
+        "source_cell_column_row": [
+          0,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          13
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 256,
+        "fitted_size": [
+          11,
+          14
+        ],
+        "frame_offset": [
+          2,
+          1
+        ],
+        "id": 1,
+        "name": "golden_spotted_dinosaur_egg",
+        "nontransparent_pixels": 121,
+        "source_bbox_xyxy_exclusive": [
+          63,
+          135,
+          296,
+          430
+        ],
+        "source_cell_column_row": [
+          1,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          15
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 512,
+        "fitted_size": [
+          14,
+          10
+        ],
+        "frame_offset": [
+          1,
+          3
+        ],
+        "id": 2,
+        "name": "amber_fossil",
+        "nontransparent_pixels": 81,
+        "source_bbox_xyxy_exclusive": [
+          10,
+          150,
+          384,
+          421
+        ],
+        "source_cell_column_row": [
+          2,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 768,
+        "fitted_size": [
+          14,
+          14
+        ],
+        "frame_offset": [
+          1,
+          1
+        ],
+        "id": 3,
+        "name": "gray_jagged_rock",
+        "nontransparent_pixels": 145,
+        "source_bbox_xyxy_exclusive": [
+          0,
+          150,
+          282,
+          422
+        ],
+        "source_cell_column_row": [
+          3,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          11,
+          12,
+          15
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 1024,
+        "fitted_size": [
+          13,
+          14
+        ],
+        "frame_offset": [
+          1,
+          1
+        ],
+        "id": 4,
+        "name": "fiery_red_orange_meteor",
+        "nontransparent_pixels": 106,
+        "source_bbox_xyxy_exclusive": [
+          86,
+          54,
+          343,
+          332
+        ],
+        "source_cell_column_row": [
+          0,
+          1
+        ],
+        "used_palette_indices": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 1280,
+        "fitted_size": [
+          11,
+          14
+        ],
+        "frame_offset": [
+          2,
+          1
+        ],
+        "id": 5,
+        "name": "cyan_hourglass",
+        "nontransparent_pixels": 122,
+        "source_bbox_xyxy_exclusive": [
+          84,
+          56,
+          293,
+          332
+        ],
+        "source_cell_column_row": [
+          1,
+          1
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          11,
+          13,
+          14,
+          15
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 1536,
+        "fitted_size": [
+          12,
+          14
+        ],
+        "frame_offset": [
+          2,
+          1
+        ],
+        "id": 6,
+        "name": "yellow_shield_star",
+        "nontransparent_pixels": 128,
+        "source_bbox_xyxy_exclusive": [
+          9,
+          39,
+          272,
+          341
+        ],
+        "source_cell_column_row": [
+          2,
+          1
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          15
+        ],
+        "word_count": 256
+      },
+      {
+        "base_address": 1792,
+        "fitted_size": [
+          0,
+          0
+        ],
+        "frame_offset": [
+          0,
+          0
+        ],
+        "id": 7,
+        "name": "empty_reserved",
+        "nontransparent_pixels": 0,
+        "source_bbox_xyxy_exclusive": null,
+        "source_cell_column_row": [
+          3,
+          1
+        ],
+        "used_palette_indices": [],
+        "word_count": 256
+      }
+    ],
+    "palette": [
+      {
+        "hex_rgb888": "#000000",
+        "index": 0,
+        "rgb888": [
+          0,
+          0,
+          0
+        ],
+        "transparent": true
+      },
+      {
+        "hex_rgb888": "#160E0F",
+        "index": 1,
+        "rgb888": [
+          22,
+          14,
+          15
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#F8F5E8",
+        "index": 2,
+        "rgb888": [
+          248,
+          245,
+          232
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#6F1903",
+        "index": 3,
+        "rgb888": [
+          111,
+          25,
+          3
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#D91B08",
+        "index": 4,
+        "rgb888": [
+          217,
+          27,
+          8
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#FF4A0A",
+        "index": 5,
+        "rgb888": [
+          255,
+          74,
+          10
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#583206",
+        "index": 6,
+        "rgb888": [
+          88,
+          50,
+          6
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#A85405",
+        "index": 7,
+        "rgb888": [
+          168,
+          84,
+          5
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#E36702",
+        "index": 8,
+        "rgb888": [
+          227,
+          103,
+          2
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#F6AD04",
+        "index": 9,
+        "rgb888": [
+          246,
+          173,
+          4
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#FFE34D",
+        "index": 10,
+        "rgb888": [
+          255,
+          227,
+          77
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#4B5948",
+        "index": 11,
+        "rgb888": [
+          75,
+          89,
+          72
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#9FA49B",
+        "index": 12,
+        "rgb888": [
+          159,
+          164,
+          155
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#29A02C",
+        "index": 13,
+        "rgb888": [
+          41,
+          160,
+          44
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#32D6D1",
+        "index": 14,
+        "rgb888": [
+          50,
+          214,
+          209
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#D7DCD3",
+        "index": 15,
+        "rgb888": [
+          215,
+          220,
+          211
+        ],
+        "transparent": false
+      }
+    ],
+    "payload_bits": 8192,
+    "rom_path": "src/assets/dino_object_4bpp.mem",
+    "rom_words": 2048,
+    "source_grid": [
+      4,
+      2
+    ],
+    "word_width_bits": 4
+  },
+  "outputs": {
+    "art/generated/dino_message_1bpp_atlas.png": {
+      "raw_rgba_sha256": "38d32db6c417577888e6fe7236104d16b5c3eaf8bdb8bdc831fd21ff935ea8a6",
+      "size": [
+        128,
+        256
+      ]
+    },
+    "art/generated/dino_message_1bpp_metadata.json": {
+      "bytes": 8179,
+      "sha256": "5053586cedcc5ba8fce127737aa4501341e1e6d113bf7948116c6a23f9353541"
+    },
+    "art/generated/dino_message_1bpp_preview.png": {
+      "raw_rgba_sha256": "9ecdabe19aedf4806eb42eac3f8f12a37aa51554c0e5fb4d4894c89602713b65",
+      "size": [
+        777,
+        435
+      ]
+    },
+    "art/generated/dino_object_4bpp_atlas.png": {
+      "raw_rgba_sha256": "d6fdeb6ae0a9f09f46f4549215a0028aa0c88df1bfd317e405e8695383e4b80b",
+      "size": [
+        128,
+        16
+      ]
+    },
+    "art/generated/dino_object_4bpp_preview.png": {
+      "raw_rgba_sha256": "4191beda03e70ae1c6a26bdd4c3e60cc68e36f7d2158f812b2446545c1ecdc8b",
+      "size": [
+        1096,
+        144
+      ]
+    },
+    "art/generated/dino_skin_4bpp_atlas.png": {
+      "raw_rgba_sha256": "4a59e939a90e2d37c25a4b6613e53392c31b5827332b5886d3701b4614eb26f2",
+      "size": [
+        128,
+        32
+      ]
+    },
+    "art/generated/dino_skin_4bpp_preview.png": {
+      "raw_rgba_sha256": "35f037baad7faf7d05c72a1b8301ad3a23ab9a0c168ae3e4d4b1f1f2f3b6d2f6",
+      "size": [
+        1064,
+        272
+      ]
+    },
+    "src/assets/dino_message_1bpp.mem": {
+      "bytes": 65536,
+      "sha256": "35773d01757e63224249dc3061885b2b00a08c70fd9ad1093e925d31c457c760"
+    },
+    "src/assets/dino_object_4bpp.mem": {
+      "bytes": 4096,
+      "sha256": "fa69fee17b6bc4a2114fb96c3ebba5ed333ef317d33d3c487b8a741a135a8793"
+    },
+    "src/assets/dino_skin_4bpp.mem": {
+      "bytes": 8192,
+      "sha256": "527d64ffcb1033cc710cd55406018fb051e162b35a4598e69d7ab0a95ed58741"
+    }
+  },
+  "schema_version": 2,
+  "skin": {
+    "address_formula": "skin_id * 1024 + y * 32 + x",
+    "frame_count": 4,
+    "frame_size": [
+      32,
+      32
+    ],
+    "frames": [
+      {
+        "base_address": 0,
+        "fitted_size": [
+          30,
+          27
+        ],
+        "frame_offset": [
+          1,
+          4
+        ],
+        "id": 0,
+        "name": "emerald_green",
+        "nontransparent_pixels": 414,
+        "source_bbox_xyxy_exclusive": [
+          87,
+          125,
+          567,
+          549
+        ],
+        "source_cell_column_row": [
+          0,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          12,
+          13,
+          15
+        ],
+        "word_count": 1024
+      },
+      {
+        "base_address": 1024,
+        "fitted_size": [
+          30,
+          27
+        ],
+        "frame_offset": [
+          1,
+          4
+        ],
+        "id": 1,
+        "name": "sunset_orange",
+        "nontransparent_pixels": 415,
+        "source_bbox_xyxy_exclusive": [
+          48,
+          125,
+          527,
+          549
+        ],
+        "source_cell_column_row": [
+          1,
+          0
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          12,
+          14,
+          15
+        ],
+        "word_count": 1024
+      },
+      {
+        "base_address": 2048,
+        "fitted_size": [
+          30,
+          27
+        ],
+        "frame_offset": [
+          1,
+          4
+        ],
+        "id": 2,
+        "name": "cobalt_blue",
+        "nontransparent_pixels": 416,
+        "source_bbox_xyxy_exclusive": [
+          88,
+          74,
+          567,
+          500
+        ],
+        "source_cell_column_row": [
+          0,
+          1
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          3,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "word_count": 1024
+      },
+      {
+        "base_address": 3072,
+        "fitted_size": [
+          30,
+          27
+        ],
+        "frame_offset": [
+          1,
+          4
+        ],
+        "id": 3,
+        "name": "pearl_white",
+        "nontransparent_pixels": 412,
+        "source_bbox_xyxy_exclusive": [
+          48,
+          75,
+          527,
+          500
+        ],
+        "source_cell_column_row": [
+          1,
+          1
+        ],
+        "used_palette_indices": [
+          1,
+          2,
+          12,
+          13,
+          14,
+          15
+        ],
+        "word_count": 1024
+      }
+    ],
+    "palette": [
+      {
+        "hex_rgb888": "#000000",
+        "index": 0,
+        "rgb888": [
+          0,
+          0,
+          0
+        ],
+        "transparent": true
+      },
+      {
+        "hex_rgb888": "#141817",
+        "index": 1,
+        "rgb888": [
+          20,
+          24,
+          23
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#FBF8EE",
+        "index": 2,
+        "rgb888": [
+          251,
+          248,
+          238
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#006B39",
+        "index": 3,
+        "rgb888": [
+          0,
+          107,
+          57
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#1EA451",
+        "index": 4,
+        "rgb888": [
+          30,
+          164,
+          81
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#57DC86",
+        "index": 5,
+        "rgb888": [
+          87,
+          220,
+          134
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#A54700",
+        "index": 6,
+        "rgb888": [
+          165,
+          71,
+          0
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#F58D05",
+        "index": 7,
+        "rgb888": [
+          245,
+          141,
+          5
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#FFD250",
+        "index": 8,
+        "rgb888": [
+          255,
+          210,
+          80
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#034AA8",
+        "index": 9,
+        "rgb888": [
+          3,
+          74,
+          168
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#078AFC",
+        "index": 10,
+        "rgb888": [
+          7,
+          138,
+          252
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#59BFFF",
+        "index": 11,
+        "rgb888": [
+          89,
+          191,
+          255
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#5C6260",
+        "index": 12,
+        "rgb888": [
+          92,
+          98,
+          96
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#B9BFBC",
+        "index": 13,
+        "rgb888": [
+          185,
+          191,
+          188
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#E2E2DC",
+        "index": 14,
+        "rgb888": [
+          226,
+          226,
+          220
+        ],
+        "transparent": false
+      },
+      {
+        "hex_rgb888": "#E9DC9A",
+        "index": 15,
+        "rgb888": [
+          233,
+          220,
+          154
+        ],
+        "transparent": false
+      }
+    ],
+    "payload_bits": 16384,
+    "rom_path": "src/assets/dino_skin_4bpp.mem",
+    "rom_words": 4096,
+    "source_grid": [
+      2,
+      2
+    ],
+    "word_width_bits": 4
+  }
+}

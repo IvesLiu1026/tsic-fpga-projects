@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07090f" />
+    <meta
+      name="description"
+      content="TSIC ARCADE Tetris — 目前 Tang Nano 4K SRAM 版本的 640×480 browser mirror。"
+    />
+    <title>TSIC ARCADE // TETRIS — FPGA Mirror</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="simulator" aria-label="TSIC Arcade Tetris FPGA browser mirror">
+      <header class="status-line">
+        <div class="identity">
+          <span class="live-dot" aria-hidden="true"></span>
+          <div>
+            <strong>TSIC FPGA MIRROR</strong>
+            <small>GW1NSR-4C · 640×480 @ 60 Hz</small>
+          </div>
+        </div>
+        <button id="hardware-reset" class="reset-button" type="button">RESET FPGA</button>
+      </header>
+
+      <section class="screen-shell" aria-label="Exact FPGA video output">
+        <div class="screen-bezel">
+          <canvas
+            id="game"
+            width="640"
+            height="480"
+            tabindex="0"
+            role="img"
+            aria-label="TSIC Arcade Tetris 640 by 480 game output"
+          ></canvas>
+          <div class="glass" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="control-deck" aria-label="Tang Nano 4K five-button controls">
+        <button class="control hold" type="button" data-button="1" aria-label="BTN1 Hold and mode">
+          <span class="button-number">BTN1</span>
+          <strong>H</strong>
+          <small>HOLD / MODE</small>
+        </button>
+        <button class="control drop" type="button" data-button="2" aria-label="BTN2 Hard drop and start">
+          <span class="button-number">BTN2</span>
+          <strong>S</strong>
+          <small>HARD / START</small>
+        </button>
+        <button class="control left" type="button" data-button="3" aria-label="BTN3 Move left">
+          <span class="button-number">BTN3</span>
+          <strong>A</strong>
+          <small>LEFT</small>
+        </button>
+        <button class="control rotate" type="button" data-button="4" aria-label="BTN4 Rotate clockwise">
+          <span class="button-number">BTN4</span>
+          <strong>K</strong>
+          <small>ROTATE CW</small>
+        </button>
+        <button class="control right" type="button" data-button="5" aria-label="BTN5 Move right">
+          <span class="button-number">BTN5</span>
+          <strong>D</strong>
+          <small>RIGHT</small>
+        </button>
+      </section>
+
+      <footer class="chord-guide">
+        <span><b>BTN3 + BTN5</b> SOFT DROP</span>
+        <span><b>BTN1 + BTN4 · 0.5s</b> PAUSE</span>
+        <span><b>TITLE: BTN1 + BTN3 / BTN5 / BTN4</b> DAS / ARR / SDF</span>
+      </footer>
+
+      <p id="runtime-status" class="sr-only" aria-live="polite">Attract screen</p>
+    </main>
+
+    <script src="tetris-engine.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

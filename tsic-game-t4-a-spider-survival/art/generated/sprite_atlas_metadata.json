@@ -1,0 +1,329 @@
+{
+  "atlases": {
+    "character": {
+      "bits_per_word": 4,
+      "frame_order": [
+        {
+          "foreground_bbox_in_cell": [
+            146,
+            63,
+            327,
+            387
+          ],
+          "id": 0,
+          "name": "peter_idle",
+          "nontransparent_words": 258,
+          "source_cell": [
+            0,
+            0,
+            443,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            83,
+            90,
+            351,
+            387
+          ],
+          "id": 1,
+          "name": "peter_run_contact",
+          "nontransparent_words": 204,
+          "source_cell": [
+            443,
+            0,
+            887,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            66,
+            77,
+            322,
+            387
+          ],
+          "id": 2,
+          "name": "peter_run_passing",
+          "nontransparent_words": 225,
+          "source_cell": [
+            887,
+            0,
+            1330,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            90,
+            42,
+            283,
+            353
+          ],
+          "id": 3,
+          "name": "peter_jump",
+          "nontransparent_words": 250,
+          "source_cell": [
+            1330,
+            0,
+            1774,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            117,
+            48,
+            392,
+            379
+          ],
+          "id": 4,
+          "name": "spider_aim_30",
+          "nontransparent_words": 173,
+          "source_cell": [
+            0,
+            443,
+            443,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            72,
+            27,
+            339,
+            379
+          ],
+          "id": 5,
+          "name": "spider_aim_60",
+          "nontransparent_words": 194,
+          "source_cell": [
+            443,
+            443,
+            887,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            24,
+            56,
+            384,
+            358
+          ],
+          "id": 6,
+          "name": "spider_swing_left",
+          "nontransparent_words": 106,
+          "source_cell": [
+            887,
+            443,
+            1330,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            23,
+            63,
+            375,
+            361
+          ],
+          "id": 7,
+          "name": "spider_swing_right",
+          "nontransparent_words": 106,
+          "source_cell": [
+            1330,
+            443,
+            1774,
+            887
+          ]
+        }
+      ],
+      "frame_size": [
+        24,
+        32
+      ],
+      "source": "art/source/characters-gpt-image-2-v1.png",
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "source_sha256": "74989cca9f9a9efb5ef86ec04fdb1516b016e2aada194316cc29efa73e95a9e3",
+      "transparent_index": 0,
+      "word_count": 6144
+    },
+    "object": {
+      "bits_per_word": 4,
+      "frame_order": [
+        {
+          "foreground_bbox_in_cell": [
+            59,
+            76,
+            373,
+            379
+          ],
+          "id": 0,
+          "name": "web_pickup",
+          "nontransparent_words": 297,
+          "source_cell": [
+            0,
+            0,
+            443,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            75,
+            54,
+            370,
+            394
+          ],
+          "id": 1,
+          "name": "spider_emblem",
+          "nontransparent_words": 292,
+          "source_cell": [
+            443,
+            0,
+            887,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            19,
+            131,
+            403,
+            308
+          ],
+          "id": 2,
+          "name": "taxi",
+          "nontransparent_words": 128,
+          "source_cell": [
+            887,
+            0,
+            1330,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            53,
+            65,
+            383,
+            390
+          ],
+          "id": 3,
+          "name": "shuriken",
+          "nontransparent_words": 177,
+          "source_cell": [
+            1330,
+            0,
+            1774,
+            443
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            46,
+            40,
+            394,
+            386
+          ],
+          "id": 4,
+          "name": "falling_billboard",
+          "nontransparent_words": 289,
+          "source_cell": [
+            0,
+            443,
+            443,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            29,
+            96,
+            415,
+            326
+          ],
+          "id": 5,
+          "name": "rooftop_drone",
+          "nontransparent_words": 140,
+          "source_cell": [
+            443,
+            443,
+            887,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            75,
+            53,
+            353,
+            374
+          ],
+          "id": 6,
+          "name": "shield_reward",
+          "nontransparent_words": 321,
+          "source_cell": [
+            887,
+            443,
+            1330,
+            887
+          ]
+        },
+        {
+          "foreground_bbox_in_cell": [
+            128,
+            44,
+            270,
+            384
+          ],
+          "id": 7,
+          "name": "hormone_reward",
+          "nontransparent_words": 106,
+          "source_cell": [
+            1330,
+            443,
+            1774,
+            887
+          ]
+        }
+      ],
+      "frame_size": [
+        24,
+        24
+      ],
+      "source": "art/source/objects-gpt-image-2-v1.png",
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "source_sha256": "5e9ec0bd082c117292f9fb4584ccfc00d8ff6269b3b2e5680e459045c9b1dda3",
+      "transparent_index": 0,
+      "word_count": 4608
+    }
+  },
+  "format": "SPIDER SURVIVAL shared-palette 4bpp atlas v1",
+  "palette_rgb888": [
+    "#FF00FF",
+    "#030611",
+    "#0B1020",
+    "#1C2340",
+    "#303A5C",
+    "#59647B",
+    "#9AA3B3",
+    "#F4F6F2",
+    "#153AA5",
+    "#2A6DDD",
+    "#8A1538",
+    "#E23A45",
+    "#F3A177",
+    "#FFD33D",
+    "#39D9ED",
+    "#9B44E8"
+  ]
+}

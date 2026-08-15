@@ -1,0 +1,86 @@
+{
+  "atlases": {
+    "items": {
+      "frame_order": [
+        "coin",
+        "gold",
+        "shield",
+        "flight",
+        "magnet",
+        "heal",
+        "clone",
+        "ghost",
+        "double",
+        "plus",
+        "minus",
+        "mirror",
+        "invert",
+        "reserved-13",
+        "reserved-14",
+        "reserved-15"
+      ],
+      "frame_size": [
+        16,
+        16
+      ],
+      "opaque_pixels": 1725,
+      "words": 4096
+    },
+    "obstacles": {
+      "frame_order": [
+        "mine",
+        "electric-hurdle",
+        "stump",
+        "laser-gate"
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "opaque_pixels": 1357,
+      "words": 4096
+    },
+    "squirrel": {
+      "frame_order": [
+        "alert-idle",
+        "run-contact",
+        "run-pass",
+        "run-air",
+        "jump-rise",
+        "double-jump",
+        "fall",
+        "hurt"
+      ],
+      "frame_size": [
+        32,
+        32
+      ],
+      "opaque_pixels": 2906,
+      "words": 8192
+    }
+  },
+  "palette_rgb888": [
+    "#0B1026",
+    "#231942",
+    "#263B66",
+    "#2DD4BF",
+    "#8FFFD3",
+    "#F9C74F",
+    "#F9844A",
+    "#E63946",
+    "#FFF1C1",
+    "#7A4930",
+    "#3A241A",
+    "#6B7A99",
+    "#FFFFFF",
+    "#B83BFF",
+    "#70C65A",
+    "#182C42"
+  ],
+  "sources": {
+    "art/generated/object-atlas-v3.png": "98bff690706e20deb30f1938545a7aa0e4af6321094c9d75c83172da916ddebe",
+    "art/generated/obstacle-atlas-v3.png": "3688bc6e501d80c08abcf5bdbe8ec31671ac9159d5ea43e93cbd59384c22710e",
+    "art/generated/squirrel-actions-v3.png": "35261527d23fcc3da9b628ffe2e919fb8ee67d7369372753e4b271552c108036"
+  },
+  "transparent_index": 0
+}

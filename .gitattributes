@@ -1,0 +1,5 @@
+*.mem linguist-generated=true
+**/skills/** linguist-vendored=true
+**/windows/original-baseline/** linguist-vendored=true
+**/src/hdmi/** linguist-vendored=true
+**/src/ip/** linguist-vendored=true

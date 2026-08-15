@@ -1,0 +1,4 @@
+impl/
+skills/fs/*.fs
+*.user
+.agents

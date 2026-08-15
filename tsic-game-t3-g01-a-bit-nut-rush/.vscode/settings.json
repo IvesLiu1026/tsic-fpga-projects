@@ -1,0 +1,14 @@
+{
+  // Verilog-HDL/SystemVerilog (mshr-h.veriloghdl) + Icarus Verilog
+  "verilog.linting.linter": "iverilog",
+
+  // Current T3-A sources. The official baseline src/ tree is preserved but is
+  // not the production game compiled by the Run Task.
+  "verilog.linting.iverilog.includePath": [
+    "fpga/src",
+    "fpga/src/game",
+    "fpga/platform"
+  ],
+
+  "verilog.linting.iverilog.arguments": "-y fpga/src -y fpga/src/game -y fpga/src/video -y fpga/platform/common -y fpga/platform/hdmi -y fpga/platform/ip"
+}

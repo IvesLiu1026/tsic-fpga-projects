@@ -1,0 +1,15 @@
+# T3-G08-B SKY UNLOCK build evidence — 2026-07-27
+#
+# SOURCE_MANIFEST is the SHA-256 of the sorted per-file SHA-256 listing for:
+# src/, sim/, tests/, scripts/, docs/, rtl-sim/, README.md, INTEGRATION_NOTES.md,
+# VERIFICATION.md, art/README.md, art/IMAGEGEN_ASSETS.md,
+# art/source/imagegen/, art/generated/imagegen/, and hdmi_coin.gprj.
+SOURCE_MANIFEST  22ec798a6830161166e6a629f0a93fac37f45349b5562bb70b71217d1ead90f6
+
+6e84693f39bd3c3b442174177b60dd6a302e435a68e94983333331e86c724d1d  impl/pnr/hdmi_coin.fs
+382dbbaaf082c5da19e9819b9f7f58acb3aba1002a43bda9e53654a744e5147e  impl/pnr/hdmi_coin.rpt.txt
+a1973353f4c5c118e6fbc7feaf463a493915e9d8b71585a5783d92906fb1d667  impl/pnr/hdmi_coin_tr_content.html
+32ceda57ead3f8f4580d6c8e07eea86686b162f418dc108167ff380dc0faa3e9  art/rtl-preview/01_locked.png
+353e6cbdbbc6c4aa60aedc15b0839a320d60875179a127c06603c30b6478cbda  art/rtl-preview/02_unlocked.png
+589f3c3ed295cfa945cb6d903298a07b112b804de9ba1ee6e6c872d72892c888  art/rtl-preview/03_game_over.png
+4895813e749cb7c696aabbb671343466c27b9fa1bd6599bf2972d2bf99cc4200  art/rtl-preview/virtual-board-full-spec.png
